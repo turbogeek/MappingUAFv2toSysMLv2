@@ -59,3 +59,7 @@ This mapping from `AllocationRollup.sysml` has one top-level trace that contains
   #eaAllocate allocation fusionToCorrelator allocate resource.trackFusion to logical.trackCorrelator;
 }
 ```
+
+## License
+
+[MIT](LICENSE). The UAF v2 and CATIA Magic libraries that the models use are separate and have their own terms.
